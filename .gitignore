@@ -1,0 +1,30 @@
+# Maven build output (rebuilt by mvn)
+target/
+
+# Packaged app and installers (made by build-installer.bat)
+dist/
+
+# IDE and editor files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+out/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Logs and temporary files
+*.log
+*.tmp
+hs_err_pid*.log
+
+# Local data (not normally inside the project, but just in case)
+vault.db
+thumbs/
+*.properties.local
